@@ -1,5 +1,6 @@
-# ShopSphere – Full-Stack E-Commerce Capstone
-
+<<<<<<< HEAD
+=======
+>>>>>>> origin/main
 A starter full-stack e-commerce application built with:
 - React + Vite frontend
 - Python Flask REST API
@@ -74,3 +75,6 @@ Never put the Supabase service-role key in frontend code or commit either secret
 
 ## Important capstone notes
 This package is a working foundation, not a production commerce deployment. Authentication, admin authorization, verified payment processing, order creation and shipping integrations should be completed and tested before accepting real orders. Do not store card numbers or CVVs. Use a payment provider's hosted checkout / tokenized flow and verify payment signatures on the server.
+=======
+# shop_sphere
+>>>>>>> 7ee2366c19f0a5ebdef236c6706b67e4ba835525
